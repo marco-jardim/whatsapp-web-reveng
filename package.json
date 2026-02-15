@@ -15,15 +15,15 @@
     "url": "https://github.com/sigalor/whatsapp-web-reveng.git"
   },
   "dependencies": {
-    "express": "^4.16.2",
+    "express": "^4.22.0",
     "fs": "0.0.1-security",
-    "lodash": "^4.17.4",
+    "lodash": "^4.17.23",
     "path": "^0.12.7",
     "string_decoder": "^1.0.3",
-    "ws": "^3.3.2"
+    "ws": "^5.2.4"
   },
   "devDependencies": {
     "concurrently": "^3.5.1",
-    "nodemon": "^1.12.5"
+    "nodemon": "^3.1.11"
   }
 }
